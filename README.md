@@ -11,7 +11,7 @@ Building usable applications with React, TypeScript, Flutter, and native Android
 
 ---
 
-I build web and mobile experiences, connect interfaces to APIs, and work through the details of data, reliability, and deployment. My selected public work spans multilingual content tools, offline-first Android apps, and Flutter developer tooling.
+I build web and mobile experiences, connect interfaces to APIs, and work through the details of data, reliability, and deployment. My selected public work spans multilingual content tools, offline-first Android apps, a native Mac app, and Flutter developer tooling.
 
 ### Selected work
 
@@ -20,13 +20,14 @@ I build web and mobile experiences, connect interfaces to APIs, and work through
 | **[One Sunnah](https://github.com/mfirmansyahidris/onesunnah-web)** · [Live demo](https://mfirmansyahidris.github.io/onesunnah-web/) | Multilingual daily reading and a protected content studio. | React, TypeScript, Firebase; editor/owner access, publication validation, RTL layouts and automated checks. |
 | **[Wellio](https://github.com/mfirmansyahidris/wellio)** | Android wellness planning, workouts, meal ideas and progress tracking. | Kotlin, Room, WorkManager; offline persistence, resumable sessions and optional AI with validated responses. |
 | **[Tanami](https://github.com/mfirmansyahidris/tanami)** | Android gardening guides and local garden tracking for Southeast Asia. | Kotlin, Jetpack Compose; local-first behavior, Indonesian/English support and optional photo analysis. |
+| **[guBOX](https://github.com/mfirmansyahidris/gubox)** · [Download](https://github.com/mfirmansyahidris/gubox/releases/latest) | Mac utility app with system readings, menu bar indicators, a scroll direction for each device and notch tools. | Swift, SwiftUI, AppKit; a separate small process per feature, signed in-app updates and a Homebrew cask. |
 | **[Translation Editor](https://github.com/mfirmansyahidris/translation-editor-flutter)** | A Flutter tool for editing application language assets. | Dart, Flutter, BLoC, GetIt and localization workflows. |
 | **[Portfolio](https://github.com/mfirmansyahidris/portfolio)** · [Visit](https://mfirmansyahidris.github.io/portfolio/) | Selected experience, app links, résumé and an interactive React dashboard demo. | UI implementation, responsive presentation and GitHub Pages deployment. |
 
 ### Technologies in my public work
 
 **Web:** React · TypeScript · JavaScript · Firebase  
-**Mobile & desktop:** Flutter · Dart · Kotlin · Jetpack Compose  
+**Mobile & desktop:** Flutter · Dart · Kotlin · Jetpack Compose · Swift · SwiftUI · AppKit  
 **Data & delivery:** Room · REST APIs · WorkManager · GitHub Actions
 
 ### How I approach engineering
